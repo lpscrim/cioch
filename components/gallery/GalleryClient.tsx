@@ -3,22 +3,13 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import ImageViewer from "@/components/gallery/ImageViewer";
-import { urlFor } from "@/sanity/lib/image";
-
-interface SanityImage {
-  _type: "image";
-  asset: {
-    _ref: string;
-    _type: "reference";
-  };
-}
 
 export interface GalleryImage {
   _id: string;
   title: string;
   heading: string;
   description: string;
-  image: SanityImage;
+  src: string;
   alt: string;
   order: number;
   featured: boolean;
@@ -50,7 +41,7 @@ export default function GalleryClient({ images }: { images: GalleryImage[] }) {
   return (
     <>
       <ImageViewer
-        selectedImage={urlFor(selectedImage.image).width(1600).height(900).url()}
+        selectedImage={selectedImage.src}
         onNext={handleNextImage}
         onPrev={handlePreviousImage}
         heading={selectedImage.heading}
@@ -66,7 +57,7 @@ export default function GalleryClient({ images }: { images: GalleryImage[] }) {
             aria-label={image.alt}
           >
             <Image
-              src={urlFor(image.image).width(400).height(300).url()}
+              src={image.src}
               alt={image.alt}
               width={200}
               height={150}

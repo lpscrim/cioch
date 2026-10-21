@@ -32,6 +32,7 @@ const ImageViewer: React.FC<ImageViewerProps> = ({
             src={selectedImage}
             alt={heading}
             fill
+            sizes="(min-width: 1280px) 75vw, 100vw"
             className="object-cover rounded-lg shadow-lg"
             priority
           />
