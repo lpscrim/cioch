@@ -1,4 +1,4 @@
-import { baseColors, colorsWithRenaissance } from "@/lib/productColors";
+﻿import { baseColors, colorsWithRenaissance } from "@/lib/productColors";
 
 export const products = [
   {
@@ -27,7 +27,7 @@ export const products = [
           "Off the peg (lightweight version) - £385.00",
           "Perfect fit (lightweight version) - £417.50",
           "",
-          "Special delivery (£300 compensation) - £10.00",
+          "Special delivery (£300 compensation) - £13.00 to £17.00 depending on weight",
           "",
           "All prices are inclusive of VAT",
         ],
@@ -72,7 +72,7 @@ export const products = [
           "",
           "Perfect fit - £380.00",
           "",
-          "Special delivery (£300 compensation) - £10.00",
+          "Special delivery (£300 compensation) - £13.00 to £17.00 depending on weight",
           "",
           "All prices are inclusive of VAT",
         ],
@@ -118,7 +118,7 @@ export const products = [
           "Off the peg (+ reinforced panels) - £405.00",
           "Perfect fit (+ reinforced panels) - £440.00",
           "",
-          "Special delivery (£300 compensation) - £10.00",
+          "Special delivery (£300 compensation) - £13.00 to £17.00 depending on weight",
           "",
           "All prices are inclusive of VAT",
         ],
@@ -165,7 +165,7 @@ export const products = [
           "Off the peg (+ optional side zips) - £325.00",
           "Perfect fit (+ optional side zips) - £355.00",
           "",
-          "Special delivery (£300 compensation) - £10.00",
+          "Special delivery (£300 compensation) - £13.00 to £17.00 depending on weight",
           "",
           "All prices are inclusive of VAT",
         ],
@@ -209,7 +209,7 @@ export const products = [
           "",
           "Perfect fit - £365.00",
           "",
-          "Special delivery (£300 compensation) - £10.00",
+          "Special delivery (£300 compensation) - £13.00 to £17.00 depending on weight",
           "",
           "All prices are inclusive of VAT",
         ],
@@ -257,7 +257,7 @@ export const products = [
           "",
           "Sewn in braces/ Internal gaiters - £10.00",
           "",
-          "Special delivery (£300 compensation) - £10.00",
+          "Special delivery (£300 compensation) - £13.00 to £17.00 depending on weight",
           "",
           "All prices are inclusive of VAT",
         ],
@@ -304,7 +304,7 @@ export const products = [
           "",
           "Internal gaiters - £10.00",
           "",
-          "Special delivery (£300 compensation) - £10.00",
+          "Special delivery (£300 compensation) - £13.00 to £17.00 depending on weight",
           "",
           "All prices are inclusive of VAT",
         ],
@@ -348,7 +348,7 @@ export const products = [
         items: [
           "Perfect fit - £255.00",
           "",
-          "Special delivery (£300 compensation) - £10.00",
+          "Special delivery (£300 compensation) - £13.00 to £17.00 depending on weight",
           "",
           "All prices are inclusive of VAT",
         ],
@@ -390,7 +390,7 @@ export const products = [
           "Off the peg  (+ Full length front zip) - £117.50",
           "Perfect fit (+ Full length front zip) - £130.00",
           "",
-          "Postage - £6.00",
+          "Postage - £10.00",
           "",
           "All prices are inclusive of VAT",
         ],
@@ -416,7 +416,7 @@ export const products = [
     ],
     brief: "The best Children's waterproofs available.",
     description:
-      "We think that these are the best children’s waterproofs around. Not cheap, but made with exactly the same fabrics as the adults’ gear - they will keep your child warm and dry in the worst weather! Ours have passed down four children over ten years and still going strong. And they are machine washable too!.  Optional reinforced shoulders and sleeves extra - please enquire before ordering.",
+      "We think that these are the best children€™s waterproofs around. Not cheap, but made with exactly the same fabrics as the adults€™ gear - they will keep your child warm and dry in the worst weather! Ours have passed down four children over ten years and still going strong. And they are machine washable too!.  Optional reinforced shoulders and sleeves extra - please enquire before ordering.",
     colors: baseColors,
     cordura: false,
     details: [
@@ -452,7 +452,7 @@ export const products = [
           "",
            "Perfect fit - *** Upon request ***",
            "",
-          "Postage - £5.00(UK)",
+          "Postage - £10.00(UK)",
           "",
           "All prices are inclusive of VAT",
         ],
@@ -466,3 +466,4 @@ export const products = [
     category: "kids",
   },
 ];
+
