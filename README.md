@@ -4,6 +4,8 @@ Website refresh for a Scottish outdoor clothing brand, built to make browsing ea
 
 **Live:** [cioch-direct.co.uk](https://cioch-direct.co.uk) · **Built:** May 2025 · Freelance client project
 
+**Case study:** [lewisscrimgeour.com/projects/cioch](https://lewisscrimgeour.com/projects/cioch)
+
 ## Features
 - Shop and product pages
 - Ordering pages for "Perfect Fit" (made to measure) and "Off The Peg" garments
