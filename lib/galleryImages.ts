@@ -1,6 +1,6 @@
 import type { GalleryImage } from "@/components/gallery/GalleryClient";
 
-// Static gallery content (Sanity CMS is paused - see paused-sanity/README.md).
+// Static gallery content.
 // Add images to /public and list them here.
 export const galleryImages: GalleryImage[] = [
   {
