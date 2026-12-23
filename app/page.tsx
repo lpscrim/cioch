@@ -17,7 +17,7 @@ export default function Home() {
           alt="The Storr, Isle of Skye"
           src="/storr.webp"
           fill
-          quality={90}
+          quality={80}
           priority
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 100vw, 2000px"
           className="object-cover"
