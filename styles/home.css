@@ -41,7 +41,8 @@
 
 
 .fade-in {
-  animation: fade-in 3s ease-in-out;
+  /* Kept short: this fades the hero heading, which is the page's largest element (LCP) */
+  animation: fade-in 1s ease-in-out;
   animation-fill-mode: backwards;
 }
 .fade-in-slow {
@@ -64,6 +65,17 @@
   }
 }
 
+/* Background photo behind <main>: a 2560px copy for wide screens and a
+   900x1600 centre crop for portrait screens, instead of the 4032px original. */
+.mobile-fixed-bg {
+  --lagan-bg: url('/lagan-wide.webp');
+}
+@media (orientation: portrait) {
+  .mobile-fixed-bg {
+    --lagan-bg: url('/lagan-tall.webp');
+  }
+}
+
 /* Mobile-friendly fixed background workaround */
 @supports (-webkit-clip-path: polygon(0 0, 0 10%, 10% 10%)) or (clip-path: polygon(0 0, 0 10%, 10% 10%)) {
   .mobile-fixed-bg {
@@ -79,7 +91,7 @@
     left: 0;
     width: 100vw;
     height: 100vh;
-    background-image: url('/lagan.webp');
+    background-image: var(--lagan-bg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -91,7 +103,7 @@
 /* Fallback for browsers that don't support the workaround */
 @supports not ((-webkit-clip-path: polygon(0 0, 0 10%, 10% 10%)) or (clip-path: polygon(0 0, 0 10%, 10% 10%))) {
   .mobile-fixed-bg {
-    background-image: url('/lagan.webp');
+    background-image: var(--lagan-bg);
     background-attachment: fixed;
     background-size: cover;
     background-position: center;
